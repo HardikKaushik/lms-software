@@ -1,0 +1,14 @@
+Django==4.2.7
+djangorestframework==3.14.0
+djangorestframework-simplejwt==5.3.0
+# psycopg2-binary>=2.9.11  # Only needed for PostgreSQL (uncomment if using PostgreSQL)
+python-dotenv==1.0.0
+django-cors-headers==4.3.1
+celery==5.3.4
+redis==5.0.1
+requests==2.31.0
+Pillow>=10.2.0
+python-dateutil==2.8.2
+django-filter==23.5
+django-extensions==3.2.3
+
